@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>HOUSE 99 — The Art of the Cut</title>
+<meta name="description" content="HOUSE 99. Not just a haircut. It's an experience.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="assets/icon.png">
+<link rel="preload" as="image" href="assets/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="intro-on">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="scis" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <g class="b1"><path d="M100 90L150 14l5 6-47 78"/><path d="M100 90L82 132"/><circle cx="72" cy="150" r="18"/></g>
+    <g class="b2"><path d="M100 90L50 14l-5 6 47 78"/><path d="M100 90L118 132"/><circle cx="128" cy="150" r="18"/></g>
+    <circle cx="100" cy="90" r="3.4" fill="currentColor"/>
+  </symbol></defs></svg>
+
+<svg id="bg" viewBox="0 0 400 800" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 120C100 60 180 220 420 140"/><path d="M-20 420C120 340 250 520 420 400"/><path d="M-20 700C90 640 220 780 420 690"/><path d="M-20 270C130 330 260 200 420 290"/></svg>
+
+<div id="intro" aria-hidden="true">
+  <svg class="isv" viewBox="0 0 390 844" preserveAspectRatio="xMidYMid meet" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path class="rl" d="M-1500 422H1900" pathLength="1"/>
+    <g transform="translate(0 422)"><g class="razor"><rect x="0" y="-11" width="70" height="22" rx="3" fill="#000"/><circle cx="20" cy="0" r="4"/><rect x="34" y="-3" width="24" height="6" rx="3"/></g></g>
+    <g class="ill">
+      <g transform="translate(26 96) rotate(-14)" class="dr" style="--d:.35s"><use href="#scis" width="110" height="110" color="#fff"/></g>
+      <g transform="translate(286 110)" class="clp dr" style="--d:.45s"><rect width="40" height="92" rx="12"/><path d="M6 0V-16M13 0V-16M20 0V-16M27 0V-16M34 0V-16"/><circle cx="20" cy="66" r="6"/></g>
+      <g transform="translate(55 690)"><rect class="dr" style="--d:.55s" width="280" height="34" rx="5"/><path class="dr" style="--d:.65s" d="M14 34v26M38 34v26M62 34v26M86 34v26M110 34v26M134 34v26M158 34v26M182 34v26M206 34v26M230 34v26M254 34v26"/></g>
+      <path class="dr" style="--d:.5s" d="M20 640C110 590 260 690 370 620"/><path class="dr" style="--d:.65s" d="M20 596C130 560 250 640 370 585"/>
+    </g>
+    <text class="n99" x="195" y="500" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-weight="700" font-size="250">99</text>
+    <image class="il" href="assets/logo.webp" x="85" y="312" width="220" height="220"/>
+    <circle class="ring" cx="195" cy="422" r="118" pathLength="1" transform="rotate(-90 195 422)"/>
+  </svg>
+  <button id="skip" type="button">SKIP</button>
+</div>
+
+<div id="prog"></div>
+<div id="cur" aria-hidden="true"><svg viewBox="-24 -24 48 48" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"><g class="cb1"><path d="M0 0L5 -19M0 0L-7 14"/><circle cx="-9" cy="18" r="4"/></g><g class="cb2"><path d="M0 0L-5 -19M0 0L7 14"/><circle cx="9" cy="18" r="4"/></g></svg></div>
+
+<header class="bar"><a href="#top" class="wm">HOUSE 99</a><button id="mb" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i></button></header>
+<nav id="menu" aria-label="Main"><a href="#top">THE HOUSE</a><a href="#links">THE LINKS</a><a href="#foot">FIND US</a><small>THE ART OF THE CUT</small></nav>
+
+<main id="app">
+  <section id="top" class="hero">
+    <img class="hlogo" src="assets/logo.webp" alt="HOUSE 99" width="600" height="600">
+    <h1><span class="o">WELCOME</span><span>TO THE</span><span>HOUSE.</span></h1>
+    <svg class="shears" aria-hidden="true"><use href="#scis" color="#fff"/></svg>
+    <small class="an">fig. 01 — the shears</small>
+    <p class="tl">NOT JUST A HAIRCUT. IT'S AN EXPERIENCE.</p>
+    <i class="hl"></i>
+  </section>
+  <div class="band" aria-hidden="true"><div><span>THE ART OF THE CUT ✂ NOT JUST A HAIRCUT ✂ HOUSE 99 ✂ </span><span>THE ART OF THE CUT ✂ NOT JUST A HAIRCUT ✂ HOUSE 99 ✂ </span></div></div>
+  <section id="links"><h2>THE LINKS<small>pick your chair</small></h2><div id="list"></div></section>
+  <footer id="foot"><img src="assets/logo.webp" alt="HOUSE 99" width="600" height="600" loading="lazy"><p>THE ART OF THE CUT</p><small>&copy; <span id="yr"></span> HOUSE 99</small></footer>
+</main>
+<div id="toast" role="status"></div>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
