@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -23,17 +23,36 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Prepare website files
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Install website files in repository root
+        run: |
+          unzip -o house99.zip -d extracted
+          cp -R extracted/h99/. .
+          rm -rf extracted
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html style.css script.js config.js README.md assets
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish HOUSE 99 website files to repository root"
+            git push
+          fi
+
+      - name: Prepare Pages artifact
         run: |
           mkdir -p site
-          unzip -o house99.zip -d extracted
-          cp -R extracted/h99/. site/
+          cp index.html style.css script.js config.js site/
+          cp -R assets site/assets
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: site
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
