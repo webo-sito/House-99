@@ -2,13 +2,11 @@
    WhatsApp accepts a full link (https://wa.me/...) or just the number with country code. */
 window.HOUSE99_CONFIG = {
   links: {
-    whatsapp:  "",   // Book Your Appointment
-    instagram: "",   // Follow Our Work
-    facebook:  "",   // Visit Our Page
-    maps:      "",   // Find Our Location (Google Maps link)
-    reviews:   ""    // Rate Your Experience (Google Reviews link)
+    whatsapp:  "",
+    instagram: "https://www.instagram.com/house_99_salon?lqvp=MXZxcDR1N2J5ZmU0dw==",
+    facebook:  "https://www.facebook.com/house99salon",
+    maps:      "https://maps.app.goo.gl/HbYVeBjeUsxBLL4s5",
+    reviews:   "https://search.google.com/local/writereview?placeid=ChIJRTiFOQCd-RQRMPDCWfuU4lM"
   },
-  extra: [
-    // { tag: "TIKTOK", title: "WATCH OUR REELS", url: "" }
-  ]
+  extra: []
 };
