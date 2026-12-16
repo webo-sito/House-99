@@ -7,10 +7,11 @@ const ICON={
  whatsapp:'<path d="M4 20l1.3-4.2A8 8 0 1 1 8.4 19z"/><path d="M9.2 8.8c.2 2.6 2.6 5 5.5 5.6l1.1-1.4-1.9-1-.9.7a4.5 4.5 0 0 1-1.8-1.8l.7-.9-1-1.9z"/>',
  instagram:'<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6"/>',
  facebook:'<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>',
- maps:'<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>',
+ tiktok:'<path d="M14 3v11.2a4.2 4.2 0 1 1-4.2-4.2"/><path d="M14 3c.5 3.2 2.5 5.2 6 5.5"/>',
+ instapay:'<path d="M4 8.5h16M4 15.5h16"/><path d="M7 5l-3 3.5L7 12M17 12l3 3.5-3 3.5"/><circle cx="12" cy="12" r="2.2"/>',
  reviews:'<path d="M12 2.5l3 6.3 6.9.8-5.1 4.7 1.4 6.9-6.2-3.5-6.2 3.5 1.4-6.9L2.1 9.6l6.9-.8z"/>',
  extra:'<path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/>'};
-const defs=[['whatsapp','WHATSAPP','BOOK YOUR APPOINTMENT'],['instagram','INSTAGRAM','FOLLOW OUR WORK'],['facebook','FACEBOOK','VISIT OUR PAGE'],['maps','GOOGLE MAPS','FIND OUR LOCATION'],['reviews','GOOGLE REVIEWS','RATE YOUR EXPERIENCE']];
+const defs=[['whatsapp','WHATSAPP','BOOK YOUR APPOINTMENT'],['instagram','INSTAGRAM','FOLLOW OUR WORK'],['facebook','FACEBOOK','VISIT OUR PAGE'],['tiktok','TIKTOK','WATCH OUR WORK'],['instapay','INSTAPAY','PAY WITH INSTAPAY'],['reviews','GOOGLE REVIEWS','RATE YOUR EXPERIENCE']];
 const items=defs.map(d=>({k:d[0],tag:d[1],title:d[2],url:norm(d[0],L[d[0]])}));
 (C.extra||[]).forEach(e=>items.push({k:'extra',tag:e.tag||'LINK',title:e.title||'OPEN',url:norm('',e.url)}));
 const live=items.filter(i=>i.url),demo=!live.length,list=$('#list');let tt;
