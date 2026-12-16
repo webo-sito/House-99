@@ -5,7 +5,8 @@ window.HOUSE99_CONFIG = {
     whatsapp:  "",
     instagram: "https://www.instagram.com/house_99_salon?lqvp=MXZxcDR1N2J5ZmU0dw==",
     facebook:  "https://www.facebook.com/house99salon",
-    maps:      "https://maps.app.goo.gl/HbYVeBjeUsxBLL4s5",
+    instapay:  "https://ipn.eg/S/aymanadal99/instapay/5EKD2m",
+    tiktok:    "https://www.tiktok.com/@hairsalon.97?_r=1&_t=ZS-9CEPa4H2SRD2",
     reviews:   "https://search.google.com/local/writereview?placeid=ChIJRTiFOQCd-RQRMPDCWfuU4lM"
   },
   extra: []
