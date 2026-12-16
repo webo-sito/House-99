@@ -18,7 +18,7 @@ const live=items.filter(i=>i.url),demo=!live.length,list=$('#list');let tt;
 const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2600)};
 (demo?items.filter(i=>i.k!=='extra'):live).forEach((it,n)=>{
   const a=document.createElement('a');a.className='panel panel-'+it.k;a.style.setProperty('--i',n);
-  a.innerHTML='<span class="ic"><svg viewBox="0 0 24 24">'+ICON[it.k]+'</svg></span><span class="tx"><em></em><b></b></span><span class="n9">99</span>';
+  a.innerHTML='<span class="ic">'+(it.k==='instapay'?'<img class="instapay-logo" src="assets/instapay-logo.svg" alt="InstaPay">':'<svg viewBox="0 0 24 24">'+ICON[it.k]+'</svg>')+'</span><span class="tx"><em></em><b></b></span><span class="n9">99</span>';
   a.querySelector('em').textContent=it.tag;a.querySelector('b').textContent=it.title;
   if(demo){a.href='#links';a.addEventListener('click',e=>{e.preventDefault();toast('Preview — add this link in config.js')})}
   else{a.href=it.url;a.target='_blank';a.rel='noopener noreferrer'}
